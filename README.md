@@ -1,2 +1,2 @@
 # Embedded Programing
-embedded programming activities
+embedded programming activities 2025-10
